@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3200&pause=1000&color=8B949E&center=true&vCenter=true&width=560&height=36&lines=Front-End+Web+Developer;HTML+Email+Template+Designer;Clean+%C2%B7+Modern+%C2%B7+High-Converting" alt="Front-End Web Developer" />
 </a>
 
-<a href="https://kafiabdullah.web.app"><img src="https://img.shields.io/badge/Portfolio-VISIT-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://kafiabdullah.web.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=flat-square&logo=googlechrome&logoColor=red" alt="Portfolio" /></a>
 <a href="mailto:contact.kafiabdullah@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
