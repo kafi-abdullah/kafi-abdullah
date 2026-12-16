@@ -1,7 +1,6 @@
 <div align="center">
 
-# WALCOME
-
+https://media.licdn.com/dms/image/v2/D5616AQF3DlXBMMaCXQ/profile-displaybackgroundimage-shrink_350_1400/B56aDh3A4PIUAU-/0/1790495690546?e=1799280000&v=beta&t=h9Zx2t080zvSf_YiXXzP6ayd5q3fgysW41vxpxKign0
 # Kafi Abdullah
 
 <a href="https://kafiabdullah.web.app">
