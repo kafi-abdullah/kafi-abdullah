@@ -1,8 +1,5 @@
 <div align="center">
 
-<img src="https://media.licdn.com/dms/image/v2/D5616AQF3DlXBMMaCXQ/profile-displaybackgroundimage-shrink_350_1400/B56aDh3A4PIUAU-/0/1790495690546?e=1799280000&v=beta&t=h9Zx2t080zvSf_YiXXzP6ayd5q3fgysW41vxpxKign0">
-
-
 <a href="https://kafiabdullah.web.app">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3200&pause=1000&color=8B949E&center=true&vCenter=true&width=560&height=36&lines=Front-End+Web+Developer;HTML+Email+Template+Designer;Clean+%C2%B7+Modern+%C2%B7+High-Converting" alt="Front-End Web Developer" />
 </a>
