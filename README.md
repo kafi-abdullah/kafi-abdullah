@@ -9,12 +9,8 @@
 </a>
 
 
-<a href="https://kafiabdullah.web.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Portfolio" />
-</a>
-<a href="mailto:contact.kafiabdullah@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" />
-</a>
+<a href="https://kafiabdullah.web.app"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Portfolio" />
+</a><a href="mailto:contact.kafiabdullah@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
 
 </div>
 
